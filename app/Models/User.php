@@ -20,6 +20,10 @@ class User extends Authenticatable implements PasskeyUser
     /** @use HasFactory<UserFactory> */
     use HasFactory, Notifiable, PasskeyAuthenticatable, TwoFactorAuthenticatable;
 
+    public static function where(string $string, string $string1, int|string|null $id)
+    {
+    }
+
     /**
      * Get the attributes that should be cast.
      *

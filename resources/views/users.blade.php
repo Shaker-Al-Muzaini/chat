@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    </head>
+    <body class="font-sans antialiased">
+       <h1>x</h1>
+    </body>
+</html>
